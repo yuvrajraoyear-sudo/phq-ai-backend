@@ -1,0 +1,15 @@
+{
+  "name": "phq-ai-backend",
+  "version": "1.0.0",
+  "main": "phq-backend.js",
+  "scripts": {
+    "start": "node phq-backend.js",
+    "dev": "node phq-backend.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "openai": "^4.28.0"
+  }
+}
